@@ -13,6 +13,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "viem": "^2.35.0"
+    "viem": "^2.58.10"
   }
 }
